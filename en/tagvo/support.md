@@ -21,6 +21,8 @@ Which tags work? NTAG213, NTAG215 and NTAG216 tags work. Tags stuck on metal are
 
 What happens to my items when I change phones? Tags hold only an identifier; your items' names stay on the phone. Before changing phones, use "Prepare backup" in Settings and save the file to Files, then use "Restore from backup" on the new phone. Restoring an iPhone backup also brings your items over.
 
+Does Tagvo read tags I wrote with another app? Tagvo also reads tags you wrote with Shortcuts and speaks their text. If you like, add it as a Tagvo item and rewrite the tag. "Help" in Settings has short guides to adding, scanning and editing.
+
 What do tips do? Tagvo is free; tips don't unlock any features, they only support development.
 
 [Read the Tagvo privacy policy](/en/tagvo/privacy/).

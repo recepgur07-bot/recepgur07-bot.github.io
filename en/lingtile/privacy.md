@@ -12,13 +12,13 @@ description: Privacy information about Lingtile progress, iCloud sync, purchases
 ---
 # Lingtile privacy policy
 
-Last updated: November 26, 2026.
+Last updated: December 5, 2026.
 
 Lingtile needs no account and uses no ads, ad tracking or analytics. Forali does not collect data about how you use the app.
 
 ## Information on your device
 
-Your courses, learning history, lists, your own words, notes and settings are stored on your device. Data moved over from Kelimelerim is processed only on your device. Read-aloud uses your device's built-in voices; no text is sent to any server.
+Your courses, learning history, lists, your own words, notes and settings are stored on your device. Read-aloud uses your device's built-in voices; no text is sent to any server.
 
 ## iCloud sync
 

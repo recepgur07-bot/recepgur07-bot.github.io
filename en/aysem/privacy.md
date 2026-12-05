@@ -13,7 +13,7 @@ description: Privacy information about Aysem progress, iCloud sync, purchases an
 ---
 # Aysem privacy policy
 
-Last updated: December 2, 2026.
+Last updated: December 5, 2026.
 
 Aysem doesn't require an account and doesn't use ads, ad tracking or analytics. Forali doesn't collect data about how you use the app.
 

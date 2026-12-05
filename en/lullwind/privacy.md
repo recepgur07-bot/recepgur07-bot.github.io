@@ -11,7 +11,7 @@ description: Privacy information about Lullwind recordings, purchases and suppor
 ---
 # Lullwind privacy policy
 
-Last updated: November 3, 2026.
+Last updated: December 5, 2026.
 
 Lullwind uses no advertising, advertising tracking or analytics tools. Forali does not collect data about your use of the app.
 
@@ -35,4 +35,4 @@ Apple handles purchases and free trials. Forali does not see your payment or App
 
 ## Support and contact
 
-If you email support, we use your address, message and any information you include to answer your request. Please do not send personal information that is not needed. [Email Lullwind support](mailto:support@forali.app).
+If you email support (with "Email Support" in Settings), we use your address, your message and the app version, device model and iOS version added to the email automatically only to answer your request. Please do not send personal information that is not needed. [Email Lullwind support](mailto:support@forali.app).

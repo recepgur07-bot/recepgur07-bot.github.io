@@ -11,7 +11,7 @@ description: Help and contact information for Lullwind.
 ---
 # Lullwind support
 
-If you have a question about Lullwind or encounter a problem, [email Forali support](mailto:support@forali.app). Please describe the issue and, if possible, include your device model and iOS or iPadOS version. Do not include personal information that is not needed.
+If you have a question about Lullwind or encounter a problem, [email Forali support](mailto:support@forali.app). In the app you can use "Email Support" in Settings; the app version, device model and iOS version are added to the email automatically. Do not include personal information that is not needed.
 
 You can manage microphone permission in your device's Settings app. Purchases are managed through your Apple account.
 

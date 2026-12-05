@@ -12,13 +12,13 @@ description: Lingtile ilerlemesi, iCloud eşitlemesi, satın alımlar ve destek 
 ---
 # Lingtile gizlilik politikası
 
-Son güncelleme: 26 Kasım 2026.
+Son güncelleme: 5 Aralık 2026.
 
 Lingtile hesap istemez; reklam, reklam takibi veya analiz araçları kullanmaz. Forali, uygulama kullanımınızla ilgili veri toplamaz.
 
 ## Cihazınızdaki bilgiler
 
-Kurslarınız, öğrenme geçmişiniz, listeleriniz, kendi eklediğiniz kelimeler, notlarınız ve ayarlarınız cihazınızda saklanır. Kelimelerim'den taşınan veriler de yalnız cihazınızda işlenir. Sesli okuma cihazınızın kendi sesleriyle yapılır; metin hiçbir sunucuya gönderilmez.
+Kurslarınız, öğrenme geçmişiniz, listeleriniz, kendi eklediğiniz kelimeler, notlarınız ve ayarlarınız cihazınızda saklanır. Sesli okuma cihazınızın kendi sesleriyle yapılır; metin hiçbir sunucuya gönderilmez.
 
 ## iCloud eşitlemesi
 

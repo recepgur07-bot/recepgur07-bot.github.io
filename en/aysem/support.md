@@ -21,7 +21,7 @@ How do I play? Pick two numbers on the table and an operation; the result become
 
 A puzzle looks wrong. The "This puzzle looks faulty" row in the Support section reports the last puzzle you opened.
 
-I can't see a pack I bought. Tap "Restore Purchases" on the store screen. Purchases are also shared with Family Sharing.
+I can't see a pack I bought. Tap "Restore Purchases" on the "Buy" screen. Purchases are also shared with Family Sharing.
 
 Does my progress move to my other device? If iCloud is on, your progress syncs between your devices signed in to the same Apple Account.
 

@@ -37,13 +37,13 @@
   privacy: https://forali.app/tr/bellball/gizlilik/
   support: https://forali.app/tr/iletisim/
   tr:
-    name: "Bellball: Sesli Penaltı"
-    subtitle: Erişilebilir Kaleci Düellosu
+    name: "Bellball: Kulakla Futbol"
+    subtitle: Gözünü kapat, golü kurtar
     platforms: iPhone ve iPad
     requires: iOS 18 veya sonrası
   en:
-    name: "Bellball: Audio Soccer Penalty"
-    subtitle: Accessible Goalkeeper Duel
+    name: "Bellball: Football by Ear"
+    subtitle: Close your eyes. Save the shot
     platforms: iPhone and iPad
     requires: iOS 18 or later
 
@@ -56,13 +56,47 @@
   privacy: https://forali.app/harfoni-privacy/
   support: https://forali.app/harfoni-privacy/support.html
   tr:
-    name: Harfoni
-    subtitle: Erişilebilir Kelime Macerası
+    name: "Harfoni: Kelime Avı"
+    subtitle: Türkçe Kelime Türetme Oyunu
     platforms: iPhone ve iPad
     requires: iOS 17 veya sonrası
   en:
-    name: Harfoni
-    subtitle: Accessible Word Adventure
+    name: "Harfoni: Kelime Avı"
+    subtitle: Turkish Word Puzzle Game
+    platforms: iPhone and iPad
+    requires: iOS 17 or later
+
+- slug: aysem
+  category: oyun
+  page: true
+  appstore: https://apps.apple.com/app/id6842047956
+  privacy: https://forali.app/tr/aysem/gizlilik/
+  support: https://forali.app/tr/aysem/destek/
+  tr:
+    name: "Aysem: Sayı Bulmacası"
+    subtitle: Dört işlemle hedefe ulaş
+    platforms: iPhone ve iPad
+    requires: iOS 17 veya sonrası
+  en:
+    name: "Aysem: Number Puzzle"
+    subtitle: Four operations, one target
+    platforms: iPhone and iPad
+    requires: iOS 17 or later
+
+- slug: trovimo
+  category: oyun
+  page: true
+  appstore: https://apps.apple.com/app/id6838161337
+  privacy: https://forali.app/tr/trovimo/gizlilik/
+  support: https://forali.app/tr/trovimo/destek/
+  tr:
+    name: "Trovimo: Sesli Eşleştirme"
+    subtitle: Meyve bulmacası, kulakla oyna
+    platforms: iPhone ve iPad
+    requires: iOS 17 veya sonrası
+  en:
+    name: "Trovimo: Audio Match-3 Puzzle"
+    subtitle: Blind-friendly fruit swap game
     platforms: iPhone and iPad
     requires: iOS 17 or later
 
@@ -175,3 +209,105 @@
     subtitle: Countdown, Reminders, Widget
     platforms: iPhone and iPad
     requires: iOS 16 or later
+
+- slug: lullwind
+  category: gunluk
+  page: true
+  appstore: https://apps.apple.com/app/id6829769067
+  privacy: https://forali.app/tr/lullwind/gizlilik/
+  support: https://forali.app/tr/lullwind/destek/
+  tr:
+    name: "Lullwind: Ninni Müzik Kutusu"
+    subtitle: Beyaz Gürültü, Uyku Sesleri
+    platforms: iPhone ve iPad
+    requires: iOS 18 veya sonrası
+  en:
+    name: "Lullwind: Lullaby Music Box"
+    subtitle: Sleep Sounds & White Noise
+    platforms: iPhone and iPad
+    requires: iOS 18 or later
+
+- slug: lingtile
+  category: ogrenme
+  page: true
+  appstore: https://apps.apple.com/app/id6839696262
+  privacy: https://forali.app/tr/lingtile/gizlilik/
+  support: https://forali.app/en/lingtile/support/
+  tr:
+    name: "Lingtile: Kelime Karoları"
+    subtitle: Oyunlarla dil öğren
+    platforms: iPhone
+    requires: iOS 17 veya sonrası
+  en:
+    name: "Lingtile: Vocabulary Tiles"
+    subtitle: Learn languages word by word
+    platforms: iPhone
+    requires: iOS 17 or later
+
+- slug: tagvo
+  category: gunluk
+  page: true
+  appstore: https://apps.apple.com/app/id6840375396
+  privacy: https://forali.app/tr/tagvo/gizlilik/
+  support: https://forali.app/tr/tagvo/destek/
+  tr:
+    name: "Tagvo"
+    subtitle: Etikete dokun, ne olduğunu duy
+    platforms: iPhone
+    requires: iOS 17 veya sonrası
+  en:
+    name: "Tagvo"
+    subtitle: Tap a tag, hear what it is
+    platforms: iPhone
+    requires: iOS 17 or later
+
+- slug: piptalk
+  category: oyun
+  page: true
+  appstore: https://apps.apple.com/app/id6827877170
+  privacy: https://forali.app/tr/piptalk/gizlilik/
+  support: https://forali.app/tr/iletisim/
+  tr:
+    name: "PipTalk: Domino Oyunu"
+    subtitle: Beşler, Meksika Treni, Sohbet
+    platforms: iPhone ve iPad
+    requires: iOS 17 veya sonrası
+  en:
+    name: "PipTalk: Dominoes & Friends"
+    subtitle: Classic, Fives & Mexican Train
+    platforms: iPhone and iPad
+    requires: iOS 17 or later
+
+- slug: peryo
+  category: gunluk
+  page: true
+  appstore: https://apps.apple.com/app/id6836212114
+  privacy: https://forali.app/peryo-privacy/
+  support: https://forali.app/peryo-privacy/support.html
+  tr:
+    name: "Peryo: Abonelik Takibi"
+    subtitle: Fatura ve Ödeme Hatırlatıcı
+    platforms: iPhone ve iPad
+    requires: iOS 18 veya sonrası
+  en:
+    name: "Peryo: Subscription Tracker"
+    subtitle: Bill & Payment Reminders
+    platforms: iPhone and iPad
+    requires: iOS 18 or later
+
+- slug: dozo
+  category: gunluk
+  page: true
+  appstore: https://apps.apple.com/app/id6835459531
+  privacy: https://forali.app/dozo-privacy/
+  support: https://forali.app/dozo-privacy/support.html
+  tr:
+    name: "Dozo: İlaç Alarmı, Hatırlatıcı"
+    subtitle: Hap ve iğne saatini kaçırmayın
+    platforms: iPhone
+    requires: iOS 18 veya sonrası
+  en:
+    name: "Dozo: Pill Reminder & Tracker"
+    subtitle: Never miss a med or injection
+    platforms: iPhone
+    requires: iOS 18 or later

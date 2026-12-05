@@ -44,7 +44,7 @@ Bellball is a goalkeeper and shooting duel you play by ear. The aim is to stop t
 
 <h2 id="tutorial">2. Tutorial</h2>
 
-New here? The tutorial walks you through step by step: first you learn the three spots of your goal, then you save balls whose direction is announced, then balls whose direction is not; you take two shots and learn how to check the score and time left. No rush and mistakes are fine; you can leave whenever you like.
+New here? The tutorial walks you through step by step: first you learn the three spots of your goal, then you save balls from directions I announce, then balls I don't announce; you take two shots and learn how to check the score and time left. No rush and mistakes are fine; you can leave whenever you like.
 
 [Back to top](#icerik){: .top}
 
@@ -88,7 +88,7 @@ On iPad with a keyboard: When it is your turn, shooting takes two steps. One: pr
 
 <h2 id="during-match">7. During a match</h2>
 
-While playing: tap with two fingers to hear the score. Swipe left with two fingers to hear the time left. Hold two fingers for three seconds to pause and open the options; status, last announcement and leave match are there, swipe right to move through them. Double-tap to return to the match. With a keyboard on iPad the Mac keys work too: arrows, Space, T, D, R and Escape.
+While playing: tap with two fingers to hear the score. Swipe left with two fingers to hear the time left. Hold two fingers for three seconds to pause and open the options; status, last announcement and leave match are there, swipe right to move through them. Double-tap to return to the match. With a keyboard on iPad the Mac keys work too: arrows, Space, T, D, R and Escape. Swiping left with three fingers also pauses and opens the options.
 
 On iPad with a keyboard: Space: score. T: time left. D: match status. R: repeat the last announcement. Escape: pause or resume.
 
@@ -158,6 +158,6 @@ A match doesn't stay at one pace: your opponent plays calm spells and pressure s
 <h2 id="price">15. Free and full version</h2>
 
 - Accessibility, announcements and VoiceOver support are always free; there are no ads.
-- Training, the pitch study and the first half of the career are always free. The Full Version and Sound Pack options are described in the Store.
+- Your first career season is free, with all sounds. After that, one career match, two friendly matches and two head-to-head matches are free every day. Training and the pitch study are always unlimited. Unlimited Play and the Sound Pack are described in the Store.
 
 [Back to top](#icerik){: .top}

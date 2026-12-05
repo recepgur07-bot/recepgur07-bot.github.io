@@ -11,7 +11,7 @@ description: Lullwind için yardım ve iletişim.
 ---
 # Lullwind destek
 
-Lullwind hakkında sorunuz varsa veya bir sorunla karşılaşırsanız [Forali desteğe e-posta gönderin](mailto:support@forali.app). Sorunu anlatırken cihaz modelinizi ve iOS veya iPadOS sürümünüzü eklemeniz yardımcı olur. Gerekmeyen kişisel bilgileri paylaşmayın.
+Lullwind hakkında sorunuz varsa veya bir sorunla karşılaşırsanız [Forali desteğe e-posta gönderin](mailto:support@forali.app). Uygulamada Ayarlar'daki "Destek e-postası gönder" satırını kullanabilirsiniz; uygulama sürümü, cihaz modeli ve iOS sürümü e-postaya otomatik eklenir. Gerekmeyen kişisel bilgileri paylaşmayın.
 
 Ses kaydetmek için mikrofon iznini cihazınızın Ayarlar uygulamasından yönetebilirsiniz. Satın alımlar Apple hesabınız üzerinden yönetilir.
 

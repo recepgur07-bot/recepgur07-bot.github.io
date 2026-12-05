@@ -218,7 +218,12 @@ Memora'nın verilerinizle ne yapıp ne yapmadığını anlatır; gizlilik politi
 ### Yardım
 
 - **Geliştiriciyi Destekle:** İsteğe bağlı destek satın alımları hiçbir özellik açmaz; yalnızca teşekkürdür. Para vermeden destek olmak için App Store'da değerlendirme de yapabilirsiniz.
+- **App Store'da değerlendirin:** Ayarlar'da geri bildirimin yanında durur ve doğrudan Memora'nın App Store sayfasındaki değerlendirme ekranını açar.
 - **Geri bildirim:** Geliştiriciye e-posta yazma ekranını açar. Cihazı sallamak da aynı ekranı açar.
+
+### Diğer uygulamalarım
+
+Ayarlar'ın son bölümü yayındaki diğer uygulamaları kısa açıklamalarıyla listeler; bir satıra dokunmak uygulamanın App Store sayfasını açar.
 
 [Başa dön](#icerik){: .top}
 

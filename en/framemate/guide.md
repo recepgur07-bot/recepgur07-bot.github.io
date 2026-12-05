@@ -142,6 +142,8 @@ When you switch to Screen mode (Cmd+2), you first choose where the picture comes
 - **Full screen:** records your whole Mac screen. If you use more than one display, you pick the one you want from Screen selection.
 - **Window:** records only one app's window. You pick it from Window selection. The window must be open and in front. A minimized window is recorded as black (see [Troubleshooting](#troubleshooting)).
 
+A **Video size** setting also appears in screen mode. With **Screen's own size, full sharpness** selected, the video is recorded at the display's real pixel size (long side capped at 3840) so text stays as sharp as on screen; when nothing is drawn on top, the video is ready at once without re-encoding. **1920 by 1080 landscape** gives a fixed size, but text is a little softer.
+
 Then you choose the sound:
 
 - **Microphone:** for your own voice and commentary.
@@ -268,7 +270,7 @@ This section covers the global shortcuts you can use while recording, even when 
 
 FrameMate's global shortcuts work when the app is in the background or when you are working in another program. When you press one, the app tells you out loud what it changed:
 
-- **Cmd+Option+R:** starts or stops the recording. When it starts you hear "Recording started". When you stop, you hear "Recording stopped. Preparing file" and then "Recording finished, file ready".
+- **Cmd+Option+R:** starts or stops the recording. When it starts you hear "Recording started". When you stop, you hear "Recording stopped. Preparing file" and then "Recording finished, file ready". While the file is prepared, VoiceOver announces the progress percentage every 10%.
 - **Cmd+Option+5:** starts or stops an audio recording.
 - **Cmd+Option+P:** pauses the recording ("Recording paused.") or resumes it. The paused part is not in the video, and the recording continues cleanly from where it left off.
 - **Cmd+Option+V, E, G:** change the layout of the picture (see [Layout switches](#layouts)).
@@ -303,7 +305,7 @@ When you stop the recording, your video file is prepared. The window stays open 
 - **Rename:** lets you give the file a new name. You do not type the extension; it is added automatically. When it is done you hear "Renamed: …".
 - **Save As:** copies the recording to another folder.
 
-Screen, camera and phone recordings are saved as standard **MP4** at 1080p, and audio recordings as **M4A**. You choose the folder where recordings are collected in the **Default recording folder** setting.
+Camera and phone recordings are saved at 1080p, and screen recordings at the video size you choose (by default the screen's own size), as standard **MP4**, and audio recordings as **M4A**. You choose the folder where recordings are collected in the **Default recording folder** setting.
 
 [Back to top](#icerik){: .top}
 

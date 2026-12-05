@@ -11,7 +11,7 @@ description: ReSort, reklamsız bir su sıralama bulmacasıdır. Süre ve hamle 
 Renkleri sıralayın, bulmacayı kendi hızınızda çözün. ReSort reklamsız bir su sıralama oyunudur: araya reklam girmez, süre ve hamle sınırı yoktur.
 {: .lead}
 
-{% include app-links.html slug="resort" languages="51 dilde arayüz" %}
+{% include app-links.html slug="resort" languages="75 dilde arayüz" %}
 
 {% include screenshots.html slug="resort" %}
 
@@ -27,6 +27,18 @@ Bir tüp seçin, sonra sıvıyı dökmek istediğiniz tüpe dokunun. Aynı renkl
 - Hamleyi geri alın, ipucu kullanın veya istediğiniz zaman yeniden başlayın.
 - 5 bölümlük öğreticiyle kuralları öğrenin.
 - Süre ve hamle sınırı yok; düşünmek için acele etmeniz gerekmez.
+
+## Özel bulmacalar
+
+- Gizli renkler: bazı katmanların rengi, üstündeki sıvı dökülene kadar saklıdır.
+- Kilitli tüpler: kilitli tüp, belirtilen renk bir tüpte tamamlanınca açılır.
+- Her pakette kolaydan zora 30 bölüm; ilk 5 bölüm ücretsizdir.
+- Her hafta herkese açık yeni bir özel bulmaca gelir.
+- Paketi bitirin, rozetini İstatistikler'de toplayın.
+
+## Bölümleri yeniden oynayın, rekorunuzu kırın
+
+Bitirdiğiniz her bölümü Bölümler ekranından, onarlı gruplar hâlinde yeniden oynayın ve en az hamle rekorunuzu geçmeye çalışın. Yeni rekor duyurulur; yeniden oynarken yıldızlarınız azalmaz. Rekorlar iCloud ile eşitlenir.
 
 ## Yıldız toplayın, rütbe atlayın
 
@@ -44,16 +56,17 @@ Bölümleri daha az hamleyle bitirerek 1–3 yıldız kazanın. Yıldız toplad�
 - VoiceOver ile tüp içeriklerini okuyun, dökülebilir hedefleri bulun ve hamle anonslarını ayarlayın.
 - Tüpleri büyütün: Otomatik, Büyük veya Çok büyük tüp boyutu.
 - İsteğe bağlı renk simgeleri, sesler ve titreşimler kullanın.
-- Büyük yazı desteği ve 51 dilde arayüz.
+- Büyük yazı desteği ve 75 dilde arayüz.
+- Gizli ve kilitli tüpler VoiceOver ile tam okunur.
 - İlerlemeniz iCloud ile aynı Apple hesabındaki cihazlarınızda eşitlenir; isterseniz kapatabilirsiniz.
 
 ## Ücret
 
-İlk 10 ana bölüm ücretsizdir. Kolay günlük bulmaca her gün herkese ücretsizdir. Orta, zor ve pazar bulmacası 10 farklı gün ücretsizdir; art arda oynama şartı yoktur.
+İlk 10 ana bölüm ve her özel paketin ilk 5 bölümü ücretsizdir. Kolay günlük bulmaca her gün herkese ücretsizdir. Orta, zor ve pazar bulmacası 10 farklı gün ücretsizdir; art arda oynama şartı yoktur.
 
 Uygulama içi satın almalar tek seferlik ödemedir; abonelik yoktur:
 
-- **Tam Sürüm:** 11. bölümden itibaren tüm ana bölümleri, 100. bölümden sonra üretilen yeni bölümleri ve sonraki günlerin orta, zor ve pazar bulmacalarını açar.
+- **Tam Sürüm:** 11. bölümden itibaren tüm ana bölümleri, 100. bölümden sonra üretilen yeni bölümleri sonraki günlerin orta, zor ve pazar bulmacalarını ve özel bulmaca paketlerinin 6–30. bölümlerini açar.
 - **Ses Paketi:** oyunun her anı için 33 ses daha, toplam 363 ek ses.
 - **Müzik Paketi:** 19 müzik kutusu melodisi daha.
 - İsterseniz geliştiriciye bağışla destek olabilirsiniz; bağış hiçbir şey açmaz.

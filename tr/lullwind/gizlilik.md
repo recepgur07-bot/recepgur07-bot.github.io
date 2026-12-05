@@ -11,7 +11,7 @@ description: Lullwind kayıtları, satın alımları ve destek iletişimi hakkı
 ---
 # Lullwind gizlilik politikası
 
-Son güncelleme: 3 Kasım 2026.
+Son güncelleme: 5 Aralık 2026.
 
 Lullwind reklam, reklam takibi veya analiz araçları kullanmaz. Forali, uygulama kullanımınızla ilgili veri toplamaz.
 
@@ -35,4 +35,4 @@ Satın alma ve ücretsiz deneme işlemlerini Apple yürütür. Ödeme ve Apple h
 
 ## Destek ve iletişim
 
-Destek için e-posta gönderirseniz adresinizi, mesajınızı ve eklediğiniz bilgileri talebinizi yanıtlamak için kullanırız. Gerekli olmayan kişisel bilgileri göndermeyin. [Lullwind desteğine e-posta gönderin](mailto:support@forali.app).
+Destek için e-posta gönderirseniz (Ayarlar'daki "Destek e-postası gönder" ile) adresinizi, mesajınızı ve e-postaya otomatik eklenen uygulama sürümü, cihaz modeli ve iOS sürümünü talebinizi yanıtlamak için kullanırız. Gerekli olmayan kişisel bilgileri göndermeyin. [Lullwind desteğine e-posta gönderin](mailto:support@forali.app).

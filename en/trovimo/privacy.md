@@ -11,7 +11,7 @@ description: Privacy information about Trovimo's local records, iCloud sync, pur
 ---
 # Trovimo privacy policy
 
-Last updated: November 23, 2026.
+Last updated: December 5, 2026.
 
 Trovimo collects no personal data. It has no ads, no ad tracking, no analytics SDKs and no account. Forali runs no server for this game.
 
@@ -29,7 +29,7 @@ The Game Pack, the Sound Pack, the Game and Sound Pack and support tips go throu
 
 ## When you contact us
 
-If you choose to email support, your address, your message and anything you attach are used only to answer your request. Please do not send personal information that is not needed.
+If you choose to email support, your address, your message, anything you attach and, if you use "Write to us" in the app, the app version, iOS version and device model added to the email automatically are used only to answer your request. Please do not send personal information that is not needed.
 
 ## Contact
 

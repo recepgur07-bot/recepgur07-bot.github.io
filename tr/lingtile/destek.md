@@ -14,6 +14,6 @@ description: Lingtile için yardım ve iletişim bilgileri.
 
 Lingtile hakkında bir sorunuz varsa ya da bir sorunla karşılaşırsanız [Forali desteğine e-posta gönderin](mailto:support@forali.app). Uygulamada Ayarlar'daki "Destek e-postası gönder" satırını kullanabilir ya da telefonu sallayabilirsiniz; uygulama sürümü, cihaz modeli ve iOS sürümü e-postaya otomatik eklenir. Gerekli olmayan kişisel bilgileri göndermeyin.
 
-Satın alımlar Apple hesabınızla yönetilir. Kelimelerim'de yaptığınız satın alımlar Lingtile'da geçerlidir; görünmüyorsa "Satın almaları geri yükle" düğmesini kullanın.
+Satın alımlar Apple hesabınızla yönetilir. Satın alımınız görünmüyorsa "Satın almaları geri yükle" düğmesini kullanın.
 
 [Lingtile gizlilik politikasını okuyun](/tr/lingtile/gizlilik/).

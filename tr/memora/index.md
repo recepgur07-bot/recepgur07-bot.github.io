@@ -11,7 +11,7 @@ description: Memora, iPhone ve iPad'deki fotoğraf ve videoları VoiceOver ile k
 Binlerce fotoğraf ve video arasında aradığınızı kolayca bulun, arşivinizi toplu olarak düzenleyin. Memora'da erişilebilirlik sonradan eklenmiş bir yama değil, uygulamanın temelidir: kaydırma ve kıstırma gibi jestlerin VoiceOver'da adlı eylem ya da düğme karşılıkları vardır, düğmeler ne yaptıklarını adlarıyla söyler.
 {: .lead}
 
-{% include app-links.html slug="memora" guide="/tr/memora/kilavuz/" languages="Türkçe, İngilizce, Almanca, İspanyolca, Portekizce, Arapça" %}
+{% include app-links.html slug="memora" guide="/tr/memora/kilavuz/" languages="Türkçe, İngilizce, Almanca, İspanyolca, Portekizce, Portekizce (Brezilya), Fransızca, İtalyanca, Japonca, Arapça, Basitleştirilmiş Çince" %}
 
 {% include screenshots.html slug="memora" %}
 

@@ -1,17 +1,19 @@
 ---
-source: Bellball/fastlane/metadata/tr/description.txt
+source:
+  - Bellball/fastlane/metadata/tr/description.txt
+  - Bellball/fastlane/asc-metadata/version/1.0.3/tr.json
 layout: default
 lang: tr
-title: "Bellball: Sesli Penaltı"
+title: "Bellball: Kulakla Futbol"
 alt_url: /en/bellball/
 description: Bellball, iPhone ve iPad'de sesle oynanan bir penaltı ve kaleci düellosudur. Ekrana bakmadan, VoiceOver ile oynanabilir.
 ---
-# Bellball: Sesli Penaltı
+# Bellball: Kulakla Futbol
 
 Şutu dinle. Köşeyi tut. Golü kurtar. Bellball, iPhone ve iPad'de sesle oynanan bir penaltı ve kaleci düellosudur: sırayla kaleyi korur ve şut çekersiniz, topun sesini takip ederek oynarsınız.
 {: .lead}
 
-{% include app-links.html slug="bellball" guide="/tr/bellball/kilavuz/" languages="16 dilde arayüz" %}
+{% include app-links.html slug="bellball" guide="/tr/bellball/kilavuz/" languages="44 dilde arayüz" %}
 
 Ekrana bakmadan oynanabilir ve VoiceOver desteği sunar. Kulaklıkla şutun yönünü daha net duyarsınız.
 
@@ -21,9 +23,13 @@ Soldan, ortadan veya sağdan gelen topu dinleyin ve kalecinizi doğru yere taş�
 
 ## Kulübünüzle kariyer yapın
 
-- 36 ülkenin liginden kurgusal bir kulüp seçin.
+- 42 ülkenin liginden kurgusal bir kulüp seçin.
 - Lig maçlarında, ülke kupalarında ve kıta turnuvalarında mücadele edin.
-- 25 seviyeli beceri sisteminde ilerleyin, kupalar kazanın, maçlarınızı bölge istatistikleriyle takip edin.
+- 35 seviyeli beceri sisteminde ilerleyin, kupalar kazanın, maçlarınızı bölge istatistikleriyle takip edin.
+
+## Günün Meydan Okuması
+
+Her gün dünyada herkese aynı 25 şut gelir; siz yalnız kalecisiniz. Yalnız günün ilk denemesi sayılır, puanlar Game Center'daki günlük tabloya gider ve oynadığınız her günle serisi uzar. Arkadaşınızı bağlantıyla davet edebilirsiniz. Ücretsizdir ve tüm seslerle oynanır.
 
 ## Sıradaki maçınızı seçin
 
@@ -33,23 +39,22 @@ Soldan, ortadan veya sağdan gelen topu dinleyin ve kalecinizi doğru yere taş�
 
 ## Stadyum kulağınızda
 
-13 dilde spiker kayıtları vardır: Türkçe, İngilizce, İspanyolca, Almanca, Arapça, İtalyanca, Korece, Fransızca, Japonca, Portekizce, Rusça, Çince ve Endonezce. Tribün uğultusu, tezahüratlar ve gol sevinçleri maç atmosferini tamamlar. Spiker ve ek stadyum sesleri Ses Paketi, deneme ve aşağıdaki başlangıç erişimiyle açılır.
+26 dilde spiker kayıtları vardır: Türkçe, İngilizce, İspanyolca, Almanca, Arapça, İtalyanca, Korece, Fransızca, Japonca, Portekizce, Rusça, Çince, Endonezce, Felemenkçe, Lehçe, İsveççe, Danca, Fince, Çekçe, Slovakça, Hırvatça, Romence, Yunanca, Ukraynaca, Malayca ve Hintçe. Tribün uğultusu, tezahüratlar ve gol sevinçleri maç atmosferini tamamlar. Ek stadyum sesleri ve kendi dilinizdeki spiker Ses Paketi ile açılır; ilk kariyer sezonu ve Günün Meydan Okuması tüm seslerle oynanır.
 
 ## Ücret
 
 İndirmek ücretsizdir.
 
-- İlk 3 gün tüm seslerle günde 7 hazırlık maçı, 7 karşılıklı maç ve bir yeni turnuva hakkınız var.
-- Sonrasında günde 2 hazırlık maçı, 3 karşılıklı maç ve 7 günde bir yeni turnuva oynayabilirsiniz.
-- Her kariyer sezonunun ilk yarısı tüm seslerle ücretsiz kalır. Antrenman ve zemin etüdünde sınır yoktur.
-- 7 günlük ücretsiz denemeyi bir kez başlatarak oyunun tamamını ve tüm sesleri açabilirsiniz. Süre bitince ücretsiz oyun devam eder, kariyeriniz ve kayıtlarınız korunur. Kendiliğinden ücret alınmaz ve abonelik başlamaz.
+- İlk kariyer sezonunun tamamı tüm seslerle ücretsizdir.
+- Sonrasında günde bir kariyer maçı, günde iki hazırlık maçı ve iki karşılıklı maç, haftada bir hazırlık turnuvası oynayabilirsiniz.
+- Antrenman ve zemin etüdünde sınır yoktur.
 
 Uygulama içi satın almalar tek seferliktir; abonelik yoktur:
 
-- **Tam Sürüm:** oyun sınırlarını kaldırır.
+- **Sınırsız Oyun:** günlük sınırları kaldırır.
 - **Ses Paketi:** spiker ve ek stadyum seslerini açar.
-- **Tam Paket:** ikisini birlikte içerir.
-- Karşılıklı maçta taraflardan birinin tam oyun erişimi varsa günlük sınır uygulanmaz.
+- **Hepsi Bir Arada:** ikisini birlikte içerir.
+- Karşılıklı maçta taraflardan birinde Sınırsız Oyun varsa günlük sınır uygulanmaz.
 - İsteğe bağlı destek satın alımları içerik açmaz.
 
 ## Erişilebilirlik ve gizlilik

@@ -12,7 +12,7 @@ description: ReRain ilerlemesi, iCloud eşitlemesi, hatırlatma, satın alımlar
 ---
 # ReRain gizlilik politikası
 
-Son güncelleme: 20 Kasım 2026.
+Son güncelleme: 5 Aralık 2026.
 
 ReRain reklam, reklam takibi veya analiz araçları kullanmaz. Forali, uygulama kullanımınızla ilgili veri toplamaz. Hesap açmanız gerekmez.
 
@@ -30,7 +30,7 @@ Günlük hatırlatma varsayılan olarak kapalıdır. Açarsanız bildirim cihaz�
 
 ## Satın alımlar
 
-Tam Sürüm, Ses Paketi, Tam Paket ve bağış işlemlerini Apple yürütür. Ödeme ve Apple hesabı bilgilerinizi Forali görmez. Apple'ın işlemleri [Apple gizlilik politikasına](https://www.apple.com/legal/privacy/) tabidir.
+Oyun Paketi, Ses Paketi, Oyun ve Ses Paketi ve bağış işlemlerini Apple yürütür. Ödeme ve Apple hesabı bilgilerinizi Forali görmez. Apple'ın işlemleri [Apple gizlilik politikasına](https://www.apple.com/legal/privacy/) tabidir.
 
 ## Destek ve iletişim
 

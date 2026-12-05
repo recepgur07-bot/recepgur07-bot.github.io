@@ -19,10 +19,15 @@ Create countdowns for birthdays, anniversaries and all your important days with 
 - **Notifications:** get reminders 30 days, 7 days and 1 day before, and on the event day, at the time you choose.
 - **Yearly repeat:** for birthdays and anniversaries, use "repeat yearly" to see which year it is and how many days are left until the next date.
 - **Widgets:** see your events on the home screen and lock screen without opening the app.
-- **Personalization:** choose one of 12 colors, add one of 24 tags and add photos from your gallery.
+- **Personalization:** choose one of 12 colors, add one of 28 tags and add photos from your gallery.
 - **Pin and filter:** keep important events at the top of the list and filter by color, tag or pinned status.
 - **Sharing:** share your events as colorful cards.
 - **Editing:** edit, delete or change any event.
+- **Siri and Shortcuts:** ask Siri how many days are left until an event or what the next event is; it also works in the Shortcuts app.
+- **Event-day celebration:** a festive confetti screen greets you when the day arrives. With Reduce Motion on, no confetti is shown; VoiceOver announces the celebration.
+- **Milestone reminders:** optional extra reminders 100 and 50 days before an event; they can be turned off in Settings.
+- **Quick start and guide:** the empty screen offers ready-made ideas; the "How to use" guide in Settings explains every feature.
+- **Accurate everywhere:** days and years are counted correctly in any calendar your phone uses (Japanese, Hijri, Buddhist and more); numbers use each language's plural forms and times follow the 12/24-hour setting. The widget follows the language chosen in the app.
 
 ## Accessibility
 

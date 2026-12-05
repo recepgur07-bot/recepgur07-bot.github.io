@@ -13,7 +13,7 @@ description: Privacy information about Tagvo items, NFC tags, voice notes, backu
 ---
 # Tagvo privacy policy
 
-Last updated: November 28, 2026.
+Last updated: December 5, 2026.
 
 Tagvo doesn't require an account and doesn't use ads, ad tracking or analytics. Forali doesn't collect data about how you use the app.
 
@@ -35,7 +35,7 @@ The "Prepare backup" button creates a single file with your items and voice note
 
 ## Siri and Shortcuts
 
-The "Where is" and scan shortcuts run on your iPhone. When Siri tells you where an item is, it gets the information from the app; Forali doesn't see these requests.
+The "Where is it?" and "Scan" shortcuts run on your iPhone. When Siri tells you where an item is, it gets the information from the app; Forali doesn't see these requests.
 
 ## Tips
 

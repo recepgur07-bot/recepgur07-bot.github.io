@@ -88,7 +88,7 @@ Klavye bağlı iPad'de: Sıra sana geçince şut çekmek iki adımdır. Bir: aş
 
 <h2 id="mac-sirasinda">7. Maç sırasında</h2>
 
-Oynarken: İki parmakla dokun, skoru duyarsın. İki parmakla sola kaydır, kalan süreyi duyarsın. İki parmakla üç saniye basılı tut, maç durur ve seçenekler açılır; durum, son anons ve maçtan çık buradadır, sağa kaydırarak gezersin. Maça dönmek için çift dokun. iPad'e klavye bağlıysa Mac tuşları da çalışır: oklar, Boşluk, T, D, R ve Escape.
+Oynarken: İki parmakla dokun, skoru duyarsın. İki parmakla sola kaydır, kalan süreyi duyarsın. İki parmakla üç saniye basılı tut, maç durur ve seçenekler açılır; durum, son anons ve maçtan çık buradadır, sağa kaydırarak gezersin. Maça dönmek için çift dokun. iPad'e klavye bağlıysa Mac tuşları da çalışır: oklar, Boşluk, T, D, R ve Escape. Üç parmakla sola kaydırmak da maçı durdurur ve seçenekleri açar.
 
 Klavye bağlı iPad'de: Boşluk: skor. T: kalan süre. D: maçın durumu. R: son anonsu tekrarla. Escape: maçı duraklat ya da sürdür.
 
@@ -158,6 +158,6 @@ Maç hep aynı hızda gitmez: rakip bazen sakin, bazen baskılı oynar. Sakinken
 <h2 id="ucret">15. Ücretsiz ve tam sürüm</h2>
 
 - Erişilebilirlik, anonslar ve VoiceOver desteği her zaman ücretsiz; oyunda reklam yok.
-- Antrenman, zemin etüdü ve kariyerin ilk yarısı hep ücretsiz. Tam Sürüm ve Ses Paketi seçenekleri Mağaza'da anlatılır.
+- İlk kariyer sezonu tüm seslerle ücretsiz. Sonra her gün bir kariyer maçı, iki hazırlık maçı ve iki karşılıklı maç ücretsiz. Antrenman ve zemin etüdü her zaman sınırsız. Sınırsız Oyun ve Ses Paketi Mağaza'da anlatılır.
 
 [Başa dön](#icerik){: .top}

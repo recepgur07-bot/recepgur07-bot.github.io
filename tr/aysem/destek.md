@@ -21,7 +21,7 @@ Nasıl oynanır? Masadaki sayılardan ikisini ve bir işlemi seçin; sonuç yeni
 
 Bir bulmaca hatalı görünüyor. Destek bölümündeki "Bu bulmaca hatalı görünüyor" satırı son açtığınız bulmacayı bildirir.
 
-Satın aldığım paket görünmüyor. Mağaza ekranındaki "Satın alımları geri yükle" düğmesine dokunun. Satın alımlar Aile Paylaşımı ile de paylaşılır.
+Satın aldığım paket görünmüyor. "Satın al" ekranındaki "Satın alımları geri yükle" düğmesine dokunun. Satın alımlar Aile Paylaşımı ile de paylaşılır.
 
 İlerlemem diğer cihazıma geçer mi? iCloud açıksa ilerlemeniz aynı Apple hesabını kullanan cihazlarınız arasında eşitlenir.
 

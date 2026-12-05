@@ -11,7 +11,7 @@ description: Memora is a free gallery app for iPhone and iPad, designed to help 
 Find what you are looking for among thousands of photos and videos, and organize your library in bulk. In Memora, accessibility is not a patch added later; it is the foundation. Gestures such as swiping and pinching have named VoiceOver actions or button equivalents, and buttons say what they do.
 {: .lead}
 
-{% include app-links.html slug="memora" guide="/en/memora/guide/" languages="Turkish, English, German, Spanish, Portuguese, Arabic" %}
+{% include app-links.html slug="memora" guide="/en/memora/guide/" languages="Turkish, English, German, Spanish, Portuguese, Portuguese (Brazil), French, Italian, Japanese, Arabic, Simplified Chinese" %}
 
 {% include screenshots.html slug="memora" %}
 

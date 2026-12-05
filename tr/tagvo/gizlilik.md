@@ -13,7 +13,7 @@ description: Tagvo eşyaları, NFC etiketleri, ses notları, yedek, bağışlar 
 ---
 # Tagvo gizlilik politikası
 
-Son güncelleme: 28 Kasım 2026.
+Son güncelleme: 5 Aralık 2026.
 
 Tagvo hesap istemez; reklam, reklam takibi veya analiz araçları kullanmaz. Forali, uygulama kullanımınızla ilgili veri toplamaz.
 
@@ -35,7 +35,7 @@ Mikrofon yalnız siz bir eşyaya ses notu kaydederken kullanılır. Ses notları
 
 ## Siri ve Kestirmeler
 
-"Nerede?" ve tarama kestirmeleri iPhone'unuzda çalışır. Siri bir eşyanın yerini söylerken bilgiyi uygulamadan alır; Forali bu istekleri görmez.
+"Eşya nerede?" ve "Tara" kestirmeleri iPhone'unuzda çalışır. Siri bir eşyanın yerini söylerken bilgiyi uygulamadan alır; Forali bu istekleri görmez.
 
 ## Bağışlar
 

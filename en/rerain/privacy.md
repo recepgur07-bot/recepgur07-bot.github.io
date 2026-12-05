@@ -12,7 +12,7 @@ description: Privacy information about ReRain progress, iCloud sync, reminders, 
 ---
 # ReRain privacy policy
 
-Last updated: November 20, 2026.
+Last updated: December 5, 2026.
 
 ReRain uses no advertising, advertising tracking or analytics tools. Forali does not collect data about your use of the app. You don't need an account.
 
@@ -30,7 +30,7 @@ The daily reminder is off by default. If you turn it on, the notification is sch
 
 ## Purchases
 
-Apple processes the Full Version, Sound Pack, Complete Bundle and tip purchases. Forali does not see your payment or Apple Account details. Apple's processing is subject to the [Apple Privacy Policy](https://www.apple.com/legal/privacy/).
+Apple processes the Game Pack, Sound Pack, Game and Sound Pack and tip purchases. Forali does not see your payment or Apple Account details. Apple's processing is subject to the [Apple Privacy Policy](https://www.apple.com/legal/privacy/).
 
 ## Support and contact
 

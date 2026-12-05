@@ -143,6 +143,8 @@ Ekran moduna geçtiğinizde (Cmd+2) önce görüntünün kaynağını seçersini
 - **Tam ekran:** Mac'inizin tüm ekranını kaydeder. Birden fazla monitör kullanıyorsanız Ekran seçimi listesinden istediğiniz ekranı belirlersiniz.
 - **Pencere:** Yalnızca tek bir uygulamanın penceresini kaydeder. Pencere seçimi listesinden istediğiniz pencereyi seçebilirsiniz. Pencerenin ekranda açık ve önde durması gerekir; simge durumuna küçültülmüş pencereler siyah bir görüntü olarak kaydedilir (ayrıntılar için bkz. [Sorun giderme](#sorun)).
 
+Ekran modunda **Video boyutu** ayarı da çıkar. **Ekranın kendi boyutunda tam keskin** seçiliyken video ekranın gerçek piksel boyutunda kaydedilir (uzun kenar en çok 3840), yazılar ekrandaki kadar keskin kalır; üstüne kamera ya da vurgu çizilmezse video yeniden kodlanmadan hemen hazır olur. **1920 çarpı 1080 yatay** sabit boyut verir ama yazılar biraz yumuşar.
+
 Ardından ses kaynaklarını belirlersiniz:
 
 - **Mikrofon:** Kendi sesinizi ve anlatımınızı kaydetmek için kullanılır.
@@ -269,7 +271,7 @@ Bu bölümde kayıt sürerken başka bir uygulamadayken bile kullanabileceğiniz
 
 FrameMate'in genel kısayolları, uygulama arka plandayken veya başka bir programda çalışırken de geçerlidir. Bir kısayola bastığınızda uygulama neyi değiştirdiğini sesli olarak bildirir:
 
-- **Cmd+Option+R:** Kaydı başlatır veya durdurur. Kayıt başlarken "Kayıt başladı", durdurulduğunda ise sırasıyla "Kayıt durdu. Dosya hazırlanıyor" ve "Kayıt tamamlandı, dosya hazır" anonsları duyulur.
+- **Cmd+Option+R:** Kaydı başlatır veya durdurur. Kayıt başlarken "Kayıt başladı", durdurulduğunda ise sırasıyla "Kayıt durdu. Dosya hazırlanıyor" ve "Kayıt tamamlandı, dosya hazır" anonsları duyulur. Dosya hazırlanırken ilerleme yüzdesi her %10'da VoiceOver ile duyurulur.
 - **Cmd+Option+5:** Ses kaydını başlatır ya da durdurur.
 - **Cmd+Option+P:** Kaydı duraklatır ("Kayıt duraklatıldı.") ya da devam ettirir. Duraklatılan bölümler videoda yer almaz, kayıt kaldığı yerden temiz şekilde devam eder.
 - **Cmd+Option+V, E, G:** Görüntü düzenini değiştirir (ayrıntılar için bkz. [Düzen geçişleri](#duzen)).
@@ -303,7 +305,7 @@ Kaydı durdurduğunuzda video dosyanız işlenir. Bu sırada pencere açık kal�
 - **Yeniden Adlandır:** Dosyaya yeni bir isim vermenizi sağlar; dosya uzantısını yazmanıza gerek yoktur, otomatik olarak eklenir. İşlem tamamlanınca "Yeniden adlandırıldı: …" anonsu gelir.
 - **Farklı Kaydet:** Kayıt dosyasını dilediğiniz başka bir klasöre kopyalar.
 
-Ekran, kamera ve telefon kayıtları 1080p kalitesinde standart **MP4** formatında; ses kayıtları ise **M4A** formatında kaydedilir. Kayıtların bilgisayarınızda hangi klasörde toplanacağını **Varsayılan kayıt klasörü** ayarından belirleyebilirsiniz.
+Kamera ve telefon kayıtları 1080p kalitesinde, ekran kayıtları ise seçtiğiniz video boyutunda (varsayılan ekranın kendi boyutu) standart **MP4** formatında; ses kayıtları ise **M4A** formatında kaydedilir. Kayıtların bilgisayarınızda hangi klasörde toplanacağını **Varsayılan kayıt klasörü** ayarından belirleyebilirsiniz.
 
 [Başa dön](#icerik){: .top}
 

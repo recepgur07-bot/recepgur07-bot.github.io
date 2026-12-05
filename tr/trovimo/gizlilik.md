@@ -11,7 +11,7 @@ description: Trovimo'daki yerel kayıtlar, iCloud eşitlemesi, satın alımlar v
 ---
 # Trovimo gizlilik politikası
 
-Son güncelleme: 23 Kasım 2026.
+Son güncelleme: 5 Aralık 2026.
 
 Trovimo hiçbir kişisel veri toplamaz. Reklam, reklam takibi, analitik SDK'sı ve hesap yoktur. Forali'nin bu oyun için bir sunucusu yoktur.
 
@@ -29,7 +29,7 @@ Oyun Paketi, Ses Paketi, Oyun ve Ses Paketi ve destek bağışları Apple'ın Ap
 
 ## Bize yazdığınızda
 
-Desteğe e-posta gönderirseniz adresiniz, mesajınız ve eklediğiniz her şey yalnız isteğinizi yanıtlamak için kullanılır. Lütfen gerekmeyen kişisel bilgi göndermeyin.
+Desteğe e-posta gönderirseniz adresiniz, mesajınız, eklediğiniz her şey ve uygulamadaki "Bize yaz" ile gönderirseniz e-postaya otomatik eklenen uygulama sürümü, iOS sürümü ve cihaz modeli yalnız isteğinizi yanıtlamak için kullanılır. Lütfen gerekmeyen kişisel bilgi göndermeyin.
 
 ## İletişim
 

@@ -15,7 +15,7 @@ Trovimo is a match-3 puzzle game you can play from start to finish with VoiceOve
 
 ## Contact
 
-For questions, problems or ideas, [email Forali support](mailto:support@forali.app). You can also write from inside the game in Settings. Please tell us your device, your iOS version and what happened.
+For questions, problems or ideas, [email Forali support](mailto:support@forali.app). You can also write from inside the game: in Settings, open "Support and feedback" and choose "Write to us"; the app version, iOS version and device model are added to the email automatically. Please tell us what happened.
 
 ## Restoring purchases
 

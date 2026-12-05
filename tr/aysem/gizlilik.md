@@ -13,7 +13,7 @@ description: Aysem sayı bulmacasının ilerleme, iCloud eşitleme, satın alma 
 ---
 # Aysem gizlilik politikası
 
-Son güncelleme: 2 Aralık 2026.
+Son güncelleme: 5 Aralık 2026.
 
 Aysem hesap istemez; reklam, reklam takibi veya analiz araçları kullanmaz. Forali, uygulama kullanımınızla ilgili veri toplamaz.
 

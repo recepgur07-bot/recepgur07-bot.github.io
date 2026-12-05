@@ -21,6 +21,8 @@ Hangi etiketler çalışır? NTAG213, NTAG215 ve NTAG216 etiketler çalışır. 
 
 Telefon değiştirirken eşyalarım ne olur? Etiketlerde yalnız bir kimlik vardır; eşyaların adları telefonda durur. Telefon değiştirmeden önce Ayarlar'da "Yedek hazırla" ile yedek alıp Dosyalar'a kaydedin, yeni telefonda "Yedekten geri al" ile açın. iPhone yedeğinden geri yükleme de eşyalarınızı taşır.
 
+Başka bir uygulamayla yazdığım etiketleri Tagvo okur mu? Kestirmeler'le yazdığınız etiketleri Tagvo da okur ve üzerindeki yazıyı söyler. İsterseniz Tagvo eşyası olarak ekleyip etikete yeniden yazabilirsiniz. Ayarlar'daki "Yardım" bölümünde eklemek, taramak ve düzenlemek için kısa anlatımlar vardır.
+
 Bağış ne işe yarar? Tagvo ücretsizdir; bağışlar hiçbir özelliği açmaz, yalnız geliştirmeyi destekler.
 
 [Tagvo gizlilik politikasını okuyun](/tr/tagvo/gizlilik/).

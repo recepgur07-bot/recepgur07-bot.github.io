@@ -1,6 +1,6 @@
 ---
 source: apple-release-kit/config/APP_PRIVACY.tsv
-kaynak_karsilastirma: "2026-10-24 — APP_PRIVACY.tsv gözden geçirildi (Mergo adı, Harfoni ve Bellball yayında); tüm yayındaki uygulamalar hâlâ Data Not Collected, metin geçerli"
+kaynak_karsilastirma: "2026-12-05 — APP_PRIVACY.tsv gözden geçirildi (Lullwind, Peryo, PipTalk, Lingtile, Tagvo, Aysem yayında); tüm yayındaki uygulamalar Data Not Collected, metin geçerli"
 layout: default
 lang: tr
 title: Gizlilik ilkelerimiz
@@ -14,7 +14,7 @@ Kişisel verilerinizi toplamamayı varsayılan kabul ediyoruz. Bir uygulamanın 
 
 ## App Store gizlilik etiketleri
 
-Ekim 2026 itibarıyla yayındaki uygulamalarımızın tamamı için App Store gizlilik etiketinde "Veri Toplanmaz" beyan edilmiştir. Her uygulamanın App Store sayfasında bu etiketi görebilirsiniz.
+Aralık 2026 itibarıyla yayındaki uygulamalarımızın tamamı için App Store gizlilik etiketinde "Veri Toplanmaz" beyan edilmiştir. Her uygulamanın App Store sayfasında bu etiketi görebilirsiniz.
 
 ## Verileriniz nerede durur
 

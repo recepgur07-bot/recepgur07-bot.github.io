@@ -36,7 +36,7 @@ Harfoni is available in Turkish only: the interface, the menus and the words you
 You get the letters of a word, shuffled. You build meaningful Turkish words from them. Each letter can be used in a word at most as many times as it is given; you do not have to use every letter.
 
 - **Target word:** a word you must find in the level. The level ends when all are found.
-- **Bonus word:** a valid word that is not a target. It gives 1 point.
+- **Bonus word:** any valid word that is not a target, common or rare. The number of bonus words is announced at the start of the level and does not change. Each gives 1 point, and every 5 bonus words earn +1 hint credit.
 
 Common Turkish words and their frequent inflected forms count. Proper names, abbreviations and very rare words do not.
 
@@ -57,7 +57,7 @@ At the end of a level you can go back and keep looking for the remaining bonus w
 <h2 id="points">3. Points and ranks</h2>
 
 - Target word: as many points as it has letters (3 for a 3-letter word, 6 for a 6-letter word).
-- Bonus word: 1 point.
+- Bonus word: 1 point (every 5 bonus words earn +1 hint credit).
 - Word opened with a hint: 1 point.
 
 Daily Puzzle and Anagram points are added to your total; Against the Clock points are not. As your total grows your rank rises, and each new rank gives 3 hint credits.
@@ -102,9 +102,10 @@ When you are stuck, you can pick one of three hints. The cost is the same in eve
 - <span lang="tr">İlk Harf ve Uzunluk</span> (3 credits): shows the first letter and the length.
 - <span lang="tr">Kelimeyi Göster</span> (5 credits): reveals the word.
 
-The remaining-words list and Shuffle are free. You start with 10 hint credits. Hint credits cannot be bought; you earn them only by playing:
+The remaining-words list and Shuffle are free. Once the targets are done, hints also show the remaining bonus words. You start with 10 hint credits. Hint credits cannot be bought; you earn them only by playing:
 
 - Finishing a level without a hint: +1
+- Every 5 bonus words in a level: +1
 - Finding all targets and bonus words in a level: +1
 - Solving the Daily Puzzle: +1; finding everything including bonuses: +3 in total
 - Every 5 anagrams: +1
@@ -117,7 +118,7 @@ If you reveal the remaining words, the find-everything reward is not given.
 
 <h2 id="daily">6. Daily Puzzle (Günün Bulmacası)</h2>
 
-Everyone gets the same puzzle each day, with 6 or 7 letters. The rules are the same as in levels. After solving it you can reopen it during the day and keep looking for bonus words. A new puzzle opens when the day changes; a missed day does not come back. You can share your result after solving.
+Everyone gets the same puzzle each day, with 6 or 7 letters. The rules are the same as in levels: bonus words give points, every 5 bonus words earn +1 hint credit, and the bonus count is announced up front and does not change. After solving it you can reopen it during the day and keep looking for bonus words. A new puzzle opens when the day changes; a missed day does not come back. You can share your result after solving.
 
 [Back to top](#icerik){: .top}
 
@@ -131,7 +132,7 @@ You get a 7-letter source word. In 90 seconds you find as many words of at least
 - 6 letters: 16 points
 - 7 or more letters: 22 points
 
-When time runs out with at least 30 points, you are offered 15 extra seconds for 3 hint credits.
+When time runs out with at least 30 points, you are offered 15 extra seconds for 5 hint credits. Extra time can be taken only once per round.
 
 [Back to top](#icerik){: .top}
 

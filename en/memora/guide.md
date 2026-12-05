@@ -218,7 +218,12 @@ Explains what Memora does and does not do with your data; the privacy policy and
 ### Help
 
 - **Support the Developer:** Optional support purchases do not unlock any features; they are simply a thank you. You can also support the app for free by leaving a rating on the App Store.
+- **Rate on the App Store:** Sits next to Feedback in Settings and opens the rating screen on Memora's App Store page.
 - **Feedback:** Opens a screen for writing an email to the developer. Shaking the device opens the same screen.
+
+### My other apps
+
+The last section of Settings lists the other published apps with a short description of each; tapping a row opens that app's App Store page.
 
 [Back to top](#icerik){: .top}
 

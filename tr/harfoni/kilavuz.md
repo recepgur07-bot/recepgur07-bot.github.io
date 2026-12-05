@@ -37,7 +37,7 @@ Bu kılavuz, Harfoni'deki Nasıl Oynanır ekranının anlattıklarını tek sayf
 Size bir kelimenin harfleri karışık verilir. Bu harflerle anlamlı Türkçe kelimeler kurarsınız. Her harfi bir kelimede en fazla verildiği kadar kullanabilirsiniz; harflerin hepsini kullanmak zorunda değilsiniz.
 
 - **Hedef kelime:** bölümde bulmanız gereken kelimeler. Hepsi bulununca bölüm biter.
-- **Bonus kelime:** hedefte olmayan ama geçerli kelime. 1 puan verir.
+- **Bonus kelime:** hedefte olmayan ama geçerli her kelime, yaygın ya da seyrek. Sayısı bölümün başında söylenir ve bölüm boyunca değişmez. Her biri 1 puan verir; her 5 bonus +1 ipucu hakkı kazandırır.
 
 Yaygın Türkçe kelimeler ve sık kullanılan çekimleri geçer. Özel adlar, kısaltmalar ve çok nadir kelimeler sayılmaz.
 
@@ -58,7 +58,7 @@ Bölüm sonunda isterseniz oyuna dönüp kalan bonus kelimeleri aramaya devam ed
 <h2 id="puan">3. Puan ve rütbeler</h2>
 
 - Hedef kelime: harf sayısı kadar puan (3 harfli 3, 6 harfli 6 puan).
-- Bonus kelime: 1 puan.
+- Bonus kelime: 1 puan (her 5 bonus +1 ipucu hakkı).
 - İpucuyla açılan kelime: 1 puan.
 
 Günün Bulmacası ve Anagram puanı da toplama eklenir; Zamana Karşı puanı eklenmez. Toplam puanınız arttıkça rütbeniz yükselir ve her yeni rütbede 3 ipucu hakkı kazanırsınız.
@@ -103,9 +103,10 @@ Takılınca üç ipucundan birini seçebilirsiniz. Bedeller her oyunda aynıdır
 - **İlk Harf ve Uzunluk** (3 hak): ilk harfi ve kaç harfli olduğunu gösterir.
 - **Kelimeyi Göster** (5 hak): kelimeyi doğrudan açar.
 
-Kalan kelimeler ve Karıştır ücretsizdir. Oyuna 10 ipucu hakkıyla başlarsınız. İpucu hakkı satın alınmaz, yalnız oynayarak kazanılır:
+Kalan kelimeler ve Karıştır ücretsizdir. Hedefler bitince ipuçları kalan bonus kelimeleri de gösterir. Oyuna 10 ipucu hakkıyla başlarsınız. İpucu hakkı satın alınmaz, yalnız oynayarak kazanılır:
 
 - Bölümü ipucu kullanmadan bitirmek: +1
+- Bölümde her 5 bonus kelime: +1
 - Bölümde hedeflerin ve bonusların tümünü bulmak: +1
 - Günün Bulmacası'nı çözmek: +1; bonuslarla birlikte tümünü bulmak: toplam +3
 - Her 5 anagram: +1
@@ -118,7 +119,7 @@ Kalanları gösterirseniz tümünü bulma ödülü verilmez.
 
 <h2 id="gunun-bulmacasi">6. Günün Bulmacası</h2>
 
-Her gün herkese aynı bulmaca gelir; harfler 6 ya da 7 tanedir. Kurallar bölümlerle aynıdır. Bulmacayı çözdükten sonra gün içinde yeniden açıp kalan bonus kelimeleri aramaya devam edebilirsiniz. Gün değişince yeni bulmaca açılır; kaçırdığınız gün geri gelmez. Çözdükten sonra sonucunuzu paylaşabilirsiniz.
+Her gün herkese aynı bulmaca gelir; harfler 6 ya da 7 tanedir. Kurallar bölümlerle aynıdır: bonus kelimeler puan verir ve her 5 bonus +1 ipucu hakkı kazandırır; bonus sayısı baştan söylenir ve değişmez. Bulmacayı çözdükten sonra gün içinde yeniden açıp kalan bonus kelimeleri aramaya devam edebilirsiniz. Gün değişince yeni bulmaca açılır; kaçırdığınız gün geri gelmez. Çözdükten sonra sonucunuzu paylaşabilirsiniz.
 
 [Başa dön](#icerik){: .top}
 
@@ -132,7 +133,7 @@ Size 7 harfli bir kaynak kelime verilir. 90 saniyede bu harflerden en az 3 harfl
 - 6 harf: 16 puan
 - 7 ve daha fazla harf: 22 puan
 
-Süre bittiğinde en az 30 puandaysanız 15 saniyelik ek süre teklifi gelir; 3 ipucu hakkı harcayarak alabilirsiniz.
+Süre bittiğinde en az 30 puandaysanız 15 saniyelik ek süre teklifi gelir; 5 ipucu hakkı harcayarak alabilirsiniz. Ek süre her turda yalnız bir kez alınır.
 
 [Başa dön](#icerik){: .top}
 

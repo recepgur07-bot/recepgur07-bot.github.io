@@ -15,7 +15,7 @@ Trovimo, VoiceOver ile baştan sona oynanabilen bir üçlü eşleştirme bulmaca
 
 ## İletişim
 
-Soru, sorun ve önerileriniz için [Forali desteğine e-posta gönderin](mailto:support@forali.app). Oyunun içinden Ayarlar'dan da yazabilirsiniz. Lütfen cihazınızı, iOS sürümünüzü ve ne olduğunu yazın.
+Soru, sorun ve önerileriniz için [Forali desteğine e-posta gönderin](mailto:support@forali.app). Oyunun içinde Ayarlar'da "Destek ve geri bildirim" bölümündeki "Bize yaz" ile de yazabilirsiniz; uygulama sürümü, iOS sürümü ve cihaz modeli e-postaya otomatik eklenir. Lütfen ne olduğunu yazın.
 
 ## Satın alımları geri yükleme
 

@@ -10,7 +10,7 @@ description: Folio, takip etmeniz gereken her şeyi kullanabileceğiniz bir deft
 
 # Folio: Takip Defterleri
 
-Takip etmeniz gereken her şeyi gerçekten kullanabileceğiniz bir deftere dönüştürün: alışveriş ve işler, faturalar ve abonelikler, ilaçlar ve alışkanlıklar, okunacak kitaplar. 30'dan fazla hazır şablon, her biri kendi alanları, durumları ve hatırlatmalarıyla.
+Takip etmeniz gereken her şeyi gerçekten kullanabileceğiniz bir deftere dönüştürün: alışveriş ve işler, faturalar ve abonelikler, alışkanlıklar ve rutinler, okunacak kitaplar. 30'dan fazla hazır şablon, her biri kendi alanları, durumları ve hatırlatmalarıyla.
 {: .lead}
 
 {% include app-links.html slug="folio" %}
@@ -43,7 +43,7 @@ Takip etmeniz gereken her şeyi gerçekten kullanabileceğiniz bir deftere dön�
 
 - "Folio'ya ekle": Siri hangi deftere ne ekleneceğini sorar, sonra "Başka?" diye devam eder.
 - "Folio'da yarın ne var", "Folio'da sırada ne var", "Folio'da dün neler yaptım".
-- "Folio'da en son ne zaman yaptım": ilaç, bitki sulama ya da evcil hayvan beslemesi için.
+- "Folio'da en son ne zaman yaptım": bitki sulama, evcil hayvan besleme ya da filtre değiştirme için.
 - "Folio'da alınacakları oku": uzun listeler beşer beşer okunur.
 
 ## Geçmiş, arşiv ve eşitleme
@@ -60,4 +60,4 @@ Takip etmeniz gereken her şeyi gerçekten kullanabileceğiniz bir deftere dön�
 
 ## Ücret
 
-İlk 2 defteriniz süresiz ve tam işlevli olarak ücretsizdir; ödeme bilgisi istenmez. Aylık, yıllık veya tek seferlik Ömür Boyu Folio Pro ile sınırsız defter, özel şablon, klasör ve tam JSON yedeği açılır. Düz metin ve CSV dışa aktarma her zaman ücretsizdir.
+İlk defteriniz süresiz ve tam işlevli olarak ücretsizdir; ödeme bilgisi istenmez. Aylık, yıllık veya tek seferlik Ömür Boyu Folio Pro ile sınırsız defter, özel şablon, klasör ve tam JSON yedeği açılır. Düz metin ve CSV dışa aktarma her zaman ücretsizdir.

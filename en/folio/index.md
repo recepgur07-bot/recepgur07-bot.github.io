@@ -10,7 +10,7 @@ description: Folio turns everything you need to track into notebooks you can act
 
 # Folio: Tracking Notebooks
 
-Turn anything you need to keep track of into a notebook you can actually use: groceries and errands, bills and subscriptions, medication and habits, books to read. Over 30 ready-made templates, each with its own fields, statuses and reminders.
+Turn anything you need to keep track of into a notebook you can actually use: groceries and errands, bills and subscriptions, habits and routines, books to read. Over 30 ready-made templates, each with its own fields, statuses and reminders.
 {: .lead}
 
 {% include app-links.html slug="folio" %}
@@ -43,7 +43,7 @@ Turn anything you need to keep track of into a notebook you can actually use: gr
 
 - "Add to Folio": Siri asks which notebook and what to add, then keeps going with "Anything else?".
 - "What's on tomorrow in Folio", "What's next in Folio", "What did I do yesterday in Folio".
-- "When did I last do it in Folio": for medication, watering plants or feeding pets.
+- "When did I last do it in Folio": for watering plants, feeding pets or changing filters.
 - "Read what's left in Folio": long lists are read five at a time.
 
 ## History, trash and sync
@@ -60,4 +60,4 @@ Turn anything you need to keep track of into a notebook you can actually use: gr
 
 ## Price
 
-Your first 2 notebooks are free forever and fully editable, with no payment info and no time limit. Monthly, yearly or one-time Lifetime Folio Pro unlocks unlimited notebooks, custom templates, folders and full JSON backup. Plain text and CSV export are always free.
+Your first notebook is free forever and fully editable, with no payment info and no time limit. Monthly, yearly or one-time Lifetime Folio Pro unlocks unlimited notebooks, custom templates, folders and full JSON backup. Plain text and CSV export are always free.
