@@ -11,7 +11,7 @@ description: PipTalk domino oyunundaki yerel kayıtlar, Game Center, telsiz, sat
 ---
 # PipTalk gizlilik politikası
 
-Son güncelleme: 30 Ekim 2026.
+Son güncelleme: 12 Aralık 2026.
 
 PipTalk'ta reklam, reklam takibi ve analitik SDK'sı yoktur. Forali, oyundaki etkinliğinizi kendi sunucularına göndermez; Forali'nin bu oyun için bir sunucusu yoktur.
 
@@ -23,15 +23,21 @@ Ayarlar, ilerleme, istatistikler, yarım kalan oyunlar, turnuva ve lig kayıtlar
 
 Arkadaşlarla oyun isteğe bağlıdır ve Apple Game Center girişi gerektirir. Masadaki oyuncular Game Center oyuncu adınızı görür. Oyun sırasında hamleleriniz, maçın durumu ve hazır tepkileriniz Game Center üzerinden masadaki diğer oyuncuların cihazına gönderilir. Bu bilgileri Forali'nin bir sunucusunda toplamayız. Game Center hesabı ve Apple'ın hizmet işlemleri [Apple'ın gizlilik politikasına](https://www.apple.com/legal/privacy/) tabidir.
 
+Game Center'a giriş yaptıysanız kazandığınız başarımlar, haftalık meydan okuma puanınız ve Usta Yolu şampiyonluk sayınız da Game Center'a gönderilir ve Game Center sıralamalarında görünür. Bu bilgiler de Forali'ye gelmez.
+
 Botlara karşı oyun ve tek başına oyunlar için Game Center girişi gerekmez.
 
 ## Telsiz (bas-konuş) ve mikrofon
 
 Mikrofon yalnız telsiz düğmesini basılı tuttuğunuz sürece kullanılır ve bunun için izniniz istenir. Kaydedilen kısa sesli mesaj Game Center üzerinden yalnız masadaki oyunculara gönderilir; gönderildikten hemen sonra cihazınızdan silinir. Sesli mesajlar Forali'ye gönderilmez ve hiçbir yerde saklanmaz. Telsizi yalnız Game Center arkadaşlarınızla açmayı seçerseniz, arkadaş listeniz bu ayar için cihazda Apple'dan okunur; Forali'ye gönderilmez.
 
+## Oyun ayarlarının güncellenmesi
+
+Oyun açılırken forali.app adresinden, herkes için aynı olan küçük bir ayar dosyası indirir (ör. ücretsiz günlük maç sayısı ya da süreli kampanyalar). Bu istekle sizi tanıyan hiçbir bilgi, kimlik ya da oyun verisi gönderilmez; dosyaya ulaşılamazsa oyun aynen çalışır.
+
 ## Satın alımlar
 
-Tam Sürüm, deneme ve destek bağışları Apple'ın App Store'u üzerinden yapılır; ödeme ve hesap bilgilerinizi Apple işler, Forali görmez. Oyun hangi ürünlere sahip olduğunuzu cihazda Apple'dan öğrenir.
+Oyun Paketi, Ses Paketi ve destek bağışları Apple'ın App Store'u üzerinden yapılır; ödeme ve hesap bilgilerinizi Apple işler, Forali görmez. Oyun hangi ürünlere sahip olduğunuzu cihazda Apple'dan öğrenir.
 
 ## Bize yazdığınızda
 
