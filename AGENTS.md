@@ -49,7 +49,7 @@ uygulama kodu + fastlane/metadata      (gerçek)
    depolarda durur (`memora`, `folio-privacy`, `oneday-support`, `oneday-privacy`,
    `kelimelerim-legal`, …). Bu sitede kök düzeyde bu adlarla klasör açılmaz; içerik
    yalnız `tr/` ve `en/` altındadır. İstisna: ayrı deposu Pages yayınlamadığı için
-   Apple'a girili adresi bu sitede duran `resort-privacy/` ve `tesbihim/`
+   Apple'a girili adresi bu sitede duran `resort-privacy/`, `izelyo-privacy/` ve `tesbihim/`
    (`gizlilik-politikasi.html`, `destek.html`); bunlar Apple'daki adres değişmeden taşınmaz.
 4. **Yalnız yayındaki uygulamalar** listelenir. Yeni uygulama yayına girince
    `_data/apps.yml`'e eklenir; bilgi uydurulmaz, doğrulanamayan alan boş bırakılır.
